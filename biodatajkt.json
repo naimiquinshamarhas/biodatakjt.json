@@ -1,0 +1,62 @@
+[
+{
+    "Nama" : "victoria Kimberly",
+    "Tanggal_Lahir" : "08 Maret 2010",
+    "Tinggi" : 162,
+    "Golongan_Darah" : "AB",
+    "Horoskop" : "Pisces",
+    "Tim" : "Passion"
+   },
+ 
+    {
+     "Nama" : "Adelia Wijaya",
+     "Tanggal_Lahir" : "01 September 2007",
+     "Tinggi" : 167,
+     "Golongan_Darah" : "B",
+     "Horoskop" : "Virgo",
+     "Tim" : "Dream"
+    },
+
+    {
+        "Nama" : "Alya Amanda",
+        "Tanggal_Lahir" : "26 Agustus 2006",
+        "Tinggi" : 162,
+        "Golongan_Darah" : "A",
+        "Horoskop" : "Virgo",
+        "Tim" : "Virgo"
+    },
+ 
+    {
+    "Nama" : "Angelina Christy",
+    "Tanggal_Lahir" : "05 Desember 2005",
+    "Tinggi" : 166,
+    "Horoskop" : "Sagitarius",
+    "TIm" : "Passion"
+},
+ 
+    {
+        "Nama" : "Anindya Ramadhani",
+        "Tanggal_Lahir" : "18 Oktober 2005",
+        "Tinggi" : 153,
+        "Golongan_Darah" : "O",
+        "Horoskop" : "Libra",
+        "Tim" : "Love"
+    },
+ 
+    {
+        "Nama" : "Catherina Vallencia",
+        "Tanggal_Lahir" : "21 Agustus 2007",
+        "Tinggi" : 162,
+        "Golongan_Darah" : "B",
+        "Horoskop" : "Leo",
+        "Tim" : "Passion"
+    },
+
+    {
+        "Nama" : "Aurhel Alana",
+        "Tinggi": 162,
+        "Golongan_Darah" : "A",
+        "Horoskop" : "Virgo",
+        "Tim" : "Love"
+    }
+ ]
